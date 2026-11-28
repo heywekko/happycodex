@@ -10,9 +10,11 @@ import { DATA_DIR } from './config.js';
 const CODEX_COMMAND_TIMEOUT_MS = 15_000;
 const DEVICE_AUTH_PROMPT_TIMEOUT_MS = 15_000;
 const DEVICE_AUTH_DEFAULT_EXPIRES_MS = 15 * 60 * 1000;
-const DEFAULT_CODEX_MODEL = 'gpt-6.1-sol';
-const DEFAULT_CODEX_REASONING_EFFORT = 'medium';
+const DEFAULT_CODEX_MODEL = 'gpt-6.2-astra';
+const DEFAULT_CODEX_REASONING_EFFORT = 'high';
 export const CODEX_MODEL_PRESETS = [
+  'gpt-6.2-astra',
+  'gpt-6.2-sol',
   'gpt-6.1-sol',
   'gpt-6-sol',
   'gpt-5.6-sol',

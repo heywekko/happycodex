@@ -41,8 +41,8 @@ export function CodexRuntimeSection({
     null,
   );
   const [apiKey, setApiKey] = useState('');
-  const [model, setModel] = useState('gpt-6.1-sol');
-  const [reasoningEffort, setReasoningEffort] = useState('medium');
+  const [model, setModel] = useState('gpt-6.2-astra');
+  const [reasoningEffort, setReasoningEffort] = useState('high');
   const [loading, setLoading] = useState(true);
   const [startingBrowserAuth, setStartingBrowserAuth] = useState(false);
   const [cancellingBrowserAuth, setCancellingBrowserAuth] = useState(false);
@@ -83,8 +83,8 @@ export function CodexRuntimeSection({
 
   useEffect(() => {
     if (!status) return;
-    setModel(status.model || 'gpt-6.1-sol');
-    setReasoningEffort(status.reasoningEffort || 'medium');
+    setModel(status.model || 'gpt-6.2-astra');
+    setReasoningEffort(status.reasoningEffort || 'high');
   }, [status]);
 
   useEffect(() => {
@@ -328,6 +328,8 @@ export function CodexRuntimeSection({
     new Set(
       [
         ...(status?.modelPresets ?? [
+          'gpt-6.2-astra',
+          'gpt-6.2-sol',
           'gpt-6.1-sol',
           'gpt-6-sol',
           'gpt-5.6-sol',
@@ -386,8 +388,8 @@ export function CodexRuntimeSection({
               </div>
             )}
             <div className="mt-1 text-xs text-muted-foreground">
-              模型：{status?.model ?? 'gpt-6.1-sol'} · 推理强度：
-              {status?.reasoningEffort ?? 'medium'}
+              模型：{status?.model ?? 'gpt-6.2-astra'} · 推理强度：
+              {status?.reasoningEffort ?? 'high'}
             </div>
           </div>
           <Button

@@ -49,11 +49,11 @@ const WORKSPACE_GROUP =
   process.env.HAPPYCLAW_WORKSPACE_GROUP || '/workspace/group';
 const WORKSPACE_IPC = process.env.HAPPYCLAW_WORKSPACE_IPC || '/workspace/ipc';
 
-const CODEX_MODEL = process.env.CODEX_MODEL?.trim() || 'gpt-6.1-sol';
+const CODEX_MODEL = process.env.CODEX_MODEL?.trim() || 'gpt-6.2-astra';
 const CODEX_REASONING_EFFORT =
   process.env.CODEX_MODEL_REASONING_EFFORT?.trim() ||
   process.env.CODEX_REASONING_EFFORT?.trim() ||
-  'medium';
+  'high';
 const configuredCodexExecTimeoutMs = Number.parseInt(
   process.env.HAPPYCODEX_CODEX_EXEC_TIMEOUT_MS || '',
   10,
